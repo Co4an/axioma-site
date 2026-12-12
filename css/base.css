@@ -61,6 +61,10 @@ a {
   transition: opacity 240ms var(--ease-out), color 240ms var(--ease-out);
 }
 
+a, button, [role="button"], label {
+  touch-action: manipulation;
+}
+
 button, input, textarea, select {
   font-family: inherit;
   font-size: inherit;

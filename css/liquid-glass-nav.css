@@ -25,7 +25,7 @@
 }
 
 .lg-shell {
-  pointer-events: auto;
+  pointer-events: none;
   width: 100%;
   max-width: calc(var(--container) - 48px);
   margin: 0 auto;
@@ -40,6 +40,7 @@
 
 /* Primary Liquid Glass Capsule */
 .lg-bar {
+  pointer-events: auto;
   position: relative;
   display: flex;
   align-items: center;
@@ -422,22 +423,30 @@
 }
 
 .lg-mobile-sheet {
-  position: relative;
-  margin-top: 10px;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  max-height: calc(100dvh - 96px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   border-radius: 24px;
   padding: 20px;
   transform-origin: top center;
   opacity: 0;
+  visibility: hidden;
   transform: translateY(-10px) scale(0.97);
   pointer-events: none;
   outline: none;
   transition:
     opacity 240ms var(--ease-fluid),
-    transform 300ms var(--ease-sheet);
+    transform 300ms var(--ease-sheet),
+    visibility 240ms var(--ease-fluid);
 }
 
 .lg-mobile-sheet.is-open {
   opacity: 1;
+  visibility: visible;
   transform: translateY(0) scale(1);
   pointer-events: auto;
 }

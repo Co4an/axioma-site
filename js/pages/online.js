@@ -277,7 +277,7 @@
           '<div style="font-weight:500; color:var(--neutral-black); font-size:0.94rem;">Перетащите документы сюда или выберите файлы</div>' +
           '<div style="font-size:0.78rem; color:var(--text-muted);">PDF, DOCX, TXT, сканы или выгрузки до 25 МБ · передача по TLS, серверы в РФ</div>' +
           '<div class="dropzone-actions">' +
-            '<label class="pill-btn pill-outline" style="min-height:38px; padding:7px 14px; font-size:0.8rem; cursor:pointer;">Выбрать файлы<input type="file" multiple accept=".pdf,.doc,.docx,.txt,.rtf,.png,.jpg" data-file-input hidden></label>' +
+            '<label class="pill-btn pill-outline file-picker-label">Выбрать файлы<input type="file" multiple accept=".pdf,.doc,.docx,.txt,.rtf,.png,.jpg" data-file-input class="sr-file-input"></label>' +
             '<button type="button" class="pill-btn pill-outline" style="min-height:38px; padding:7px 14px; font-size:0.8rem;" data-fill-preset>' + presetLabel + '</button>' +
           '</div>' +
           chipsHtml +
