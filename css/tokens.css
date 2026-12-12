@@ -1,0 +1,35 @@
+/* ==========================================================================
+   AXIOMA AI — ARCHITECTURAL DESIGN TOKENS & LIQUID GLASS SYSTEM
+   Surface/base #FFFFFF · Badge/badge #F3F4F4 · Text/primary #3A3E42 · Black #000000
+   Dark canvas #0B0E11 · Fluted Glass · Dappled Shadows · Optical Prism Motif
+   Typography: Manrope (400 & 500 ONLY) + JetBrains Mono (tabular-nums)
+   ========================================================================== */
+
+:root {
+  --surface-base: #FFFFFF;
+  --surface-badge: #F3F4F4;
+  --text-primary: #3A3E42;
+  --neutral-black: #000000;
+  --dark-canvas: #0B0E11;
+  --dark-elevated: #121519;
+  --text-muted: #7A8086;
+  --text-muted-dark: #9EA4AA;
+  --hairline-light: rgba(0, 0, 0, 0.10);
+  --hairline-dark: rgba(255, 255, 255, 0.16);
+  --glass-dark: rgba(255, 255, 255, 0.10);
+  --status-loss: #B91C1C;
+  --status-gain: #047857;
+  --status-warn: #B45309;
+
+  --font-display: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Menlo, monospace;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-fluid: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --radius-card: 14px;
+  --radius-pill: 9999px;
+  --container: 1320px;
+  --nav-clearance: 92px;
+}

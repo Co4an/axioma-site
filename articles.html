@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>База знаний, статьи, 152-ФЗ и кейсы — AXIOMA AI</title>
+  <meta name="description" content="Полный архив статей блога, справочника 152-ФЗ (51 проверка, штрафы 420-ФЗ, судебная практика), исследований и 5 кейсов AXIOMA AI.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000000'/%3E%3Ctext x='6' y='21' font-family='sans-serif' font-size='14' fill='%23FFFFFF'%3EAX%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/liquid-glass-nav.css">
+  <link rel="stylesheet" href="./css/articles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к статьям</a>
+
+  <div class="kb-read-progress" id="kb-read-progress" aria-hidden="true"></div>
+  <div class="lg-sheet-scrim" id="lg-sheet-scrim" aria-hidden="true"></div>
+
+  <header class="lg-header" id="site-header" data-glass-theme="dark">
+    <div class="lg-shell">
+      <div class="lg-bar">
+        <a href="./index.html#top" class="lg-brand">AXIOMA.</a>
+
+        <nav class="lg-nav" aria-label="Основная навигация">
+          <div class="lg-lens" aria-hidden="true"></div>
+          <a href="./index.html#ecosystem" class="lg-link" data-nav-target="ecosystem">Продукты</a>
+          <a href="./index.html#cockpit" class="lg-link" data-nav-target="cockpit">Кокпит</a>
+          <a href="./index.html#services" class="lg-link" data-nav-target="services">Услуги</a>
+          <a href="./online.html" class="lg-link" data-nav-target="online">Онлайн-сервисы</a>
+          <a href="./index.html#proof" class="lg-link" data-nav-target="proof">Кейсы и ROI</a>
+          <a href="./articles.html" class="lg-link is-active" data-nav-target="knowledge" aria-current="page">База знаний</a>
+          <a href="./index.html#contacts" class="lg-link" data-nav-target="contacts">Контакты</a>
+        </nav>
+
+        <div class="lg-actions">
+          <a href="./index.html#contacts" class="lg-cta">Запросить демо</a>
+          <button type="button" class="lg-menu-btn" id="lg-menu-btn" aria-label="Открыть меню навигации" aria-expanded="false" aria-controls="lg-mobile-sheet">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lg-mobile-sheet" id="lg-mobile-sheet" role="dialog" aria-label="Навигация AXIOMA AI" aria-hidden="true" tabindex="-1">
+        <ul class="lg-sheet-list">
+          <li><a href="./index.html#top">Главная</a></li>
+          <li><a href="./index.html#ecosystem">Продукты (8 решений)</a></li>
+          <li><a href="./index.html#cockpit">Кокпит «Радар управления»</a></li>
+          <li><a href="./index.html#services">Услуги и налоговая защита</a></li>
+          <li><a href="./online.html">Онлайн-сервисы: ИИ-юрист и 152-ФЗ →</a></li>
+          <li><a href="./index.html#proof">Кейсы (5) и расчёт ROI</a></li>
+          <li><a href="./articles.html" aria-current="page">База знаний, 152-ФЗ и статьи →</a></li>
+          <li><a href="./index.html#contacts">Контакты и NDA</a></li>
+        </ul>
+
+        <div class="lg-sheet-meta">
+          <div>
+            <div class="lg-sheet-meta-label">Связь</div>
+            <div><a href="mailto:info@axioma-ai.ru" class="tabular">info@axioma-ai.ru</a></div>
+            <div><a href="https://t.me/Ruskem" target="_blank" rel="noopener noreferrer">Telegram: @Ruskem</a></div>
+          </div>
+          <div>
+            <div class="lg-sheet-meta-label">Компания</div>
+            <div>ООО «Аксиома ИИ»</div>
+            <div class="tabular">ИНН 9734018505 · РКН 77-26-527195</div>
+          </div>
+        </div>
+
+        <a href="./index.html#contacts" class="lg-sheet-cta">Запросить демо</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         VIEW 1: CATALOG (DARK FLUTED TOP + EDITORIAL MAGAZINE GRID)
+         ========================================================= -->
+    <div id="portal-catalog-view">
+      <section class="kb-fluted-band" data-theme="dark">
+        <div class="wrap">
+          <div class="kb-hero-grid">
+            <div id="hero-featured-slot">
+              <span class="kb-dark-pill" id="hero-feat-badge">Выбор редакции · 152-ФЗ и 420-ФЗ</span>
+              <h1 class="kb-hero-h1" id="hero-feat-title" tabindex="0" role="button"></h1>
+              <p class="kb-hero-summary" id="hero-feat-summary"></p>
+              <div class="kb-hero-actions">
+                <button type="button" class="pill-btn pill-white" id="hero-feat-btn">Читать материал →</button>
+              </div>
+            </div>
+
+            <div class="kb-hero-picks" id="hero-picks"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kb-catalog-band" id="list" data-theme="light">
+        <div class="wrap">
+          <div class="kb-controls">
+            <div class="kb-pill-bar" role="tablist" aria-label="Фильтр материалов">
+              <button type="button" class="kb-filter-btn is-active" data-group="all">Все (31)</button>
+              <button type="button" class="kb-filter-btn" data-group="handbook">152-ФЗ (5)</button>
+              <button type="button" class="kb-filter-btn" data-group="cases">Кейсы (5)</button>
+              <button type="button" class="kb-filter-btn" data-group="blog">Блог (3)</button>
+              <button type="button" class="kb-filter-btn" data-group="research">Исследования (6)</button>
+              <button type="button" class="kb-filter-btn" data-group="ai-russia">ИИ в России (6)</button>
+              <button type="button" class="kb-filter-btn" data-group="news">Новости AI (6)</button>
+            </div>
+
+            <div class="kb-search-wrap">
+              <svg class="kb-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-3.5-3.5"></path>
+              </svg>
+              <input type="search" id="portal-search" class="kb-search-input" placeholder="Поиск: 420-ФЗ, 1С, ФНС..." aria-label="Поиск по базе знаний">
+              <button type="button" id="portal-search-clear" class="kb-search-clear" aria-label="Очистить поиск" hidden>×</button>
+            </div>
+          </div>
+
+          <div class="kb-status-row">
+            <span id="portal-count" class="tabular">Показано 31 из 31 материалов</span>
+            <span id="portal-filter-hint">Нажмите на любую карточку для чтения</span>
+          </div>
+
+          <div class="kb-magazine-grid" id="portal-grid" aria-live="polite"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         VIEW 2: FULL-PAGE ARTICLE READER (DARK FLUTED COVER + WHITE LONGREAD)
+         ========================================================= -->
+    <div id="portal-article-view" hidden>
+      <section class="kb-fluted-band kb-article-hero" data-theme="dark">
+        <div class="wrap">
+          <button type="button" class="kb-back-btn" id="article-back-btn">← Все материалы базы знаний</button>
+
+          <div class="kb-article-meta-row">
+            <span class="kb-dark-pill" id="pr-badge" style="margin-bottom: 0;">Материал</span>
+            <span class="tabular kb-article-meta-text" id="pr-meta"></span>
+          </div>
+
+          <h1 class="kb-article-h1" id="pr-title"></h1>
+          <p class="kb-article-lead" id="pr-summary"></p>
+
+          <div class="kb-case-hero-kpis" id="pr-case-kpis" hidden>
+            <div class="kb-case-hero-kpi">
+              <small id="pr-k1-label"></small>
+              <strong class="tabular" id="pr-k1-val"></strong>
+            </div>
+            <div class="kb-case-hero-kpi">
+              <small id="pr-k2-label"></small>
+              <strong class="tabular" id="pr-k2-val"></strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kb-article-band" data-theme="light">
+        <div class="wrap">
+          <div class="kb-article-layout">
+            <aside class="kb-article-aside">
+              <div id="pr-toc-wrap" hidden>
+                <div class="kb-toc-title tabular">Содержание</div>
+                <ul class="kb-toc-list" id="pr-toc-list"></ul>
+              </div>
+
+              <div class="kb-aside-card">
+                <h3>Нужен аудит или внедрение?</h3>
+                <p>Проверяем сайт и контур ПДн по 54 модулям 152-ФЗ и внедряем «Радар управления» в закрытом контуре.</p>
+                <a href="./index.html#contacts" class="pill-btn pill-black" style="width: 100%; min-height: 40px; font-size: 0.84rem;">Запросить демо</a>
+              </div>
+            </aside>
+
+            <article class="kb-article-main">
+              <div class="article-prose" id="pr-body"></div>
+
+              <div class="kb-article-foot">
+                <a id="pr-source-link" href="https://axioma-ai.ru" target="_blank" rel="noopener noreferrer" style="font-size: 0.86rem; text-decoration: underline;">Оригинал на axioma-ai.ru ↗</a>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                  <button type="button" class="pill-btn pill-outline" id="article-foot-back">← К списку материалов</button>
+                  <a href="./index.html#contacts" class="pill-btn pill-black">Обсудить задачу</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="kb-related-section" id="pr-related-section">
+            <div class="kb-related-head">
+              <h2>Читать далее</h2>
+              <span style="font-size: 0.82rem; color: var(--text-muted);">Материалы по теме и ключевые кейсы</span>
+            </div>
+            <div class="kb-magazine-grid" id="pr-related-grid"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="kb-footer">
+    <div class="wrap">
+      <div class="kb-footer-row">
+        <div>ООО «Аксиома ИИ» · ИНН 9734018505 · Реестр операторов ПДн РКН № 77-26-527195</div>
+        <div class="kb-footer-links">
+          <a href="./index.html">← На главную</a>
+          <a href="mailto:info@axioma-ai.ru" class="tabular">info@axioma-ai.ru</a>
+          <a href="https://t.me/Ruskem" target="_blank" rel="noopener noreferrer">Telegram: @Ruskem</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/data/content.js" defer></script>
+  <script src="./js/data/blocks.js" defer></script>
+  <script src="./js/components/liquid-glass-nav.js" defer></script>
+  <script src="./js/pages/articles.js" defer></script>
+</body>
+</html>

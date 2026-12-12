@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AXIOMA AI — Радар управления для собственника и команды</title>
+  <meta name="description" content="Российский ИИ-интегратор ООО «Аксиома ИИ». Радар управления, Цифровой совет директоров, AXIOMA LAW, Контракт-Аналитика, AXIOMA Confer, Сканер 152-ФЗ, Агенты контроля, статьи и кейсы.">
+  <meta property="og:title" content="AXIOMA AI — Радар управления и закрытый корпоративный ИИ-контур">
+  <meta property="og:description" content="Каждое утро — где бизнес теряет деньги, в рублях и с именем ответственного. Рост прибыли +73%, ответ за 60 секунд, совместимо с российскими ОС.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000000'/%3E%3Ctext x='6' y='21' font-family='sans-serif' font-size='14' fill='%23FFFFFF'%3EAX%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/liquid-glass-nav.css">
+  <link rel="stylesheet" href="./css/sections.css">
+  <link rel="stylesheet" href="./css/catalog-glass.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <div class="lg-sheet-scrim" id="lg-sheet-scrim" aria-hidden="true"></div>
+
+  <!-- Adaptive Liquid Glass Top Navigation -->
+  <header class="lg-header" id="site-header" data-glass-theme="dark">
+    <div class="lg-shell">
+      <div class="lg-bar">
+        <a href="#top" class="lg-brand">AXIOMA.</a>
+
+        <nav class="lg-nav" aria-label="Основная навигация">
+          <div class="lg-lens" aria-hidden="true"></div>
+          <a href="#ecosystem" class="lg-link" data-nav-target="ecosystem">Продукты</a>
+          <a href="#cockpit" class="lg-link" data-nav-target="cockpit">Кокпит</a>
+          <a href="#services" class="lg-link" data-nav-target="services">Услуги</a>
+          <a href="./online.html" class="lg-link" data-nav-target="online">Онлайн-сервисы</a>
+          <a href="#proof" class="lg-link" data-nav-target="proof">Кейсы и ROI</a>
+          <a href="./articles.html" class="lg-link" data-nav-target="knowledge">База знаний</a>
+          <a href="#contacts" class="lg-link" data-nav-target="contacts">Контакты</a>
+        </nav>
+
+        <div class="lg-actions">
+          <a href="#contacts" class="lg-cta">Запросить демо</a>
+          <button type="button" class="lg-menu-btn" id="lg-menu-btn" aria-label="Открыть меню навигации" aria-expanded="false" aria-controls="lg-mobile-sheet">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lg-mobile-sheet" id="lg-mobile-sheet" role="dialog" aria-label="Навигация AXIOMA AI" aria-hidden="true" tabindex="-1">
+        <ul class="lg-sheet-list">
+          <li><a href="#top">Главная</a></li>
+          <li><a href="#ecosystem">Продукты (8 решений)</a></li>
+          <li><a href="#cockpit">Кокпит «Радар управления»</a></li>
+          <li><a href="#services">Услуги и налоговая защита</a></li>
+          <li><a href="./online.html">Онлайн-сервисы: ИИ-юрист и 152-ФЗ →</a></li>
+          <li><a href="#proof">Кейсы (5) и расчёт ROI</a></li>
+          <li><a href="./articles.html">База знаний, 152-ФЗ и статьи →</a></li>
+          <li><a href="#contacts">Контакты и NDA</a></li>
+        </ul>
+
+        <div class="lg-sheet-meta">
+          <div>
+            <div class="lg-sheet-meta-label">Связь</div>
+            <div><a href="mailto:info@axioma-ai.ru" class="tabular">info@axioma-ai.ru</a></div>
+            <div><a href="https://t.me/Ruskem" target="_blank" rel="noopener noreferrer">Telegram: @Ruskem</a></div>
+          </div>
+          <div>
+            <div class="lg-sheet-meta-label">Компания</div>
+            <div>ООО «Аксиома ИИ»</div>
+            <div class="tabular">ИНН 9734018505 · РКН 77-26-527195</div>
+          </div>
+        </div>
+
+        <a href="#contacts" class="lg-sheet-cta">Запросить демо</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Full-Text Article / Case Modal Reader -->
+  <div class="reader-backdrop" id="reader-backdrop" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="reader-dialog">
+      <div class="reader-topbar">
+        <div>
+          <span class="soft-badge" id="reader-badge" style="margin-bottom: 0;">Статья</span>
+          <span class="tabular" id="reader-meta" style="font-size: 0.78rem; color: var(--text-muted); margin-left: 10px;"></span>
+        </div>
+        <button type="button" class="circle-btn" id="reader-close" aria-label="Закрыть статью">×</button>
+      </div>
+      <h2 id="reader-title" style="font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 500; letter-spacing: -0.03em; line-height: 1.15; color: var(--neutral-black); margin-bottom: 18px;"></h2>
+      <div class="article-prose" id="reader-body"></div>
+      <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--hairline-light); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; align-items: center;">
+        <a href="./articles.html" id="reader-full-link" class="pill-btn pill-outline">Открыть на отдельной странице →</a>
+        <a href="#contacts" class="pill-btn pill-black" id="reader-cta">Обсудить внедрение</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- =========================================================
+         BAND 1: HERO (DARK FULL-BLEED FLUTED PHOTOGRAPHY)
+         ========================================================= -->
+    <section class="hero-band" id="top" data-theme="dark">
+      <img src="./assets/images/hero-fluted.jpg" alt="Архитектурный стеклянный офис через рифлёное стекло" class="hero-bg-img">
+      <div class="fluted-overlay" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="wrap hero-main-row">
+        <div class="hero-copy-col">
+          <h1 class="hero-h1">
+            Радар управления для собственника и управленческой команды.
+          </h1>
+          <p class="hero-sub">
+            Каждое утро — где бизнес теряет деньги, в рублях и с именем ответственного. Ответ на любой вопрос о вашем бизнесе за 60 секунд вместо 3–4 дней ожидания отчётов. Развёртывается в закрытом контуре вашей компании на российских ОС.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacts" class="pill-btn pill-white">Запросить демо</a>
+            <a href="#cockpit" class="text-cta">Как работает Радар →</a>
+            <a href="./articles.html" class="text-cta">Статьи и база 152-ФЗ →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-manifesto">
+        <div class="wrap">
+          <div class="manifesto-grid">
+            <div class="manifesto-cell">
+              <div class="manifesto-kicker">Из практики управления</div>
+              <div class="manifesto-text">20+ лет управления холдингами и +73% прибыли дивизиона за 5 лет на реальных данных 1С.</div>
+            </div>
+            <div class="manifesto-cell">
+              <div class="manifesto-kicker">Интеллектуальная собственность</div>
+              <div class="manifesto-text">8 программ в реестре Роспатента РФ. Полная работа без галлюцинаций по первичным документам.</div>
+            </div>
+            <div class="manifesto-cell">
+              <div class="manifesto-kicker">Российские ОС и 152-ФЗ</div>
+              <div class="manifesto-text">Сертифицировано с Astra Linux 1.8, РЕД ОС 8, РОСА «Хром» 12, АльтерОС и Альт Сервер 11.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 2: PROBLEM + DAPPLED SHADOWS + TAGLINE REVEAL + PRISM
+         ========================================================= -->
+    <section class="band-light dappled-canvas" id="problem" data-theme="light">
+      <div class="wrap">
+        <div class="problem-split">
+          <div>
+            <span class="soft-badge">Почему выбирают AXIOMA AI</span>
+            <h2 class="display-h2">
+              Анализ продаж занимал 3–4 дня. Теперь ответ готов за 60 секунд.
+            </h2>
+            <p class="lead-copy">
+              Мы управляли разноотраслевыми группами компаний и отвечали за результат. Инструменты, созданные для собственных задач, мы превратили в ИИ-продукты: единый источник правды без фильтров менеджмента, с ежедневным срезом в 08:00 и контролем рисков внутри вашего периметра.
+            </p>
+          </div>
+
+          <div class="photo-card-frame">
+            <img src="./assets/images/founder-tkachev.jpg" alt="Алексей Иванович Ткачёв — Генеральный директор и основатель AXIOMA AI" class="founder-portrait-img">
+          </div>
+        </div>
+
+        <div class="tagline-block">
+          <p class="tagline-reveal" data-tagline-reveal>
+            У меня все данные в системе верифицированы. Я получаю не отчёты, а мгновенный, точный и безэмоциональный анализ. Это эволюция управления на основе законченного мышления.
+          </p>
+
+          <div class="prism-row">
+            <div class="prism-word" aria-label="AXIOMA.">AXIOMA.</div>
+            <div style="max-width: 38ch; font-size: 0.9rem; color: var(--text-muted);">
+              — Алексей Иванович Ткачёв, генеральный директор и основатель ООО «Аксиома ИИ». Выступления:
+              <a href="https://youtu.be/fgcGB44hk2w" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: var(--neutral-black);">ВЭФ 2023</a> ·
+              <a href="https://vk.com/video242659827_456239035?list=2113de75ed10ccb221" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: var(--neutral-black);">ВЭФ 2025</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 3: DIAGNOSTIC TRACE — ВСКРЫТЬ ПОТЕРИ (DARK #0B0E11)
+         ========================================================= -->
+    <section class="band-dark" data-theme="dark">
+      <svg class="trace-svg" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="490" x2="1440" y2="40" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+        <circle cx="960" cy="190" r="7" fill="#FFFFFF"/>
+        <circle cx="960" cy="190" r="24" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+      </svg>
+
+      <div class="wrap trace-grid">
+        <div>
+          <h2 class="dark-h2">Цифровой совет<br>и срез 08:00</h2>
+          <p style="margin-top: 18px; color: var(--text-muted-dark); max-width: 46ch;">
+            Помимо суточного мониторинга потерь в 1С, агенты «Цифрового совета директоров» по ролям готовят повестку и позиции с доказательствами до заседания — люди принимают решения, система контролирует сроки.
+          </p>
+        </div>
+
+        <div class="loss-breakdown">
+          <div style="font-size: 0.78rem; color: var(--text-muted-dark); padding-bottom: 12px;">Пример повестки: Заседание № 7 · Поток ролей</div>
+          <div class="loss-row">
+            <span>Финансы — дебиторская задолженность +38%, кассовый разрыв через 6 недель</span>
+            <strong class="tabular" style="font-weight: 500;">Риск</strong>
+          </div>
+          <div class="loss-row">
+            <span>Коммерция — ограничить отгрузки сверх лимита с 15-го, предоплата 50%</span>
+            <strong class="tabular" style="font-weight: 500;">Мера</strong>
+          </div>
+          <div class="loss-row">
+            <span>Юрист — претензии готовы, пени 0,1% в день с 31-го дня</span>
+            <strong class="tabular" style="font-weight: 500;">Право</strong>
+          </div>
+          <div class="loss-row" style="border-bottom: none; padding-top: 18px;">
+            <span style="color: var(--surface-base);">Решение — лимит, претензия, график к 20-му в протокол и на контроль</span>
+            <strong class="tabular" style="font-weight: 500;">Без найма</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 4: 5-CARD STEPPED PYRAMID + FULL 8 PRODUCTS + INDUSTRY INDEX
+         ========================================================= -->
+    <section class="band-light" id="ecosystem" data-theme="light">
+      <div class="wrap">
+        <div class="split-header">
+          <h2 class="display-h2">Семь инструментов<br>и SaaS-кабинет 152-ФЗ.</h2>
+          <p style="font-size: 1.1rem; line-height: 1.5; color: var(--neutral-black);">
+            От ежедневного кокпита собственника до правовой аналитики и контроля выгрузок 1С <span style="color: var(--text-muted);">— каждый модуль работает как отдельно, так и в едином закрытом контуре.</span>
+          </p>
+        </div>
+
+        <div class="pyramid-grid" role="tablist" aria-label="Ключевые направления продуктов">
+          <article class="pyramid-card step-sm" role="tab" tabindex="0" aria-selected="false" data-module="confer">
+            <img src="./assets/images/pyramid-confer.jpg" alt="Переговорная комната для AXIOMA Confer">
+            <div class="pyramid-scrim"></div>
+            <div class="pyramid-caption">
+              <h3>AXIOMA Confer</h3>
+              <p>10 поведенческих показателей по голосу, 98–100% цитат</p>
+            </div>
+          </article>
+
+          <article class="pyramid-card step-md" role="tab" tabindex="0" aria-selected="false" data-module="law">
+            <img src="./assets/images/pyramid-law.jpg" alt="Правовой архив AXIOMA LAW">
+            <div class="pyramid-scrim"></div>
+            <div class="pyramid-caption">
+              <h3>LAW и Контракт-Аналитика</h3>
+              <p>7 юрисдикций, 12 факторов риска договоров</p>
+            </div>
+          </article>
+
+          <article class="pyramid-card step-lg is-active" role="tab" tabindex="0" aria-selected="true" data-module="radar">
+            <img src="./assets/images/pyramid-radar.jpg" alt="Управленческий кабинет Радар управления">
+            <div class="pyramid-scrim"></div>
+            <div class="pyramid-caption">
+              <h3>«Радар управления»</h3>
+              <p>11 модулей бизнеса, 10 сигналов за 24 ч, ответ за 60 сек</p>
+            </div>
+          </article>
+
+          <article class="pyramid-card step-md" role="tab" tabindex="0" aria-selected="false" data-module="scanner">
+            <img src="./assets/images/pyramid-enclave.jpg" alt="Серверный контур Сканера 152-ФЗ">
+            <div class="pyramid-scrim"></div>
+            <div class="pyramid-caption">
+              <h3>Сканер 152-ФЗ (Box + SaaS)</h3>
+              <p>82 проверки в коробке / 54 модуля в кабинете</p>
+            </div>
+          </article>
+
+          <article class="pyramid-card step-sm" role="tab" tabindex="0" aria-selected="false" data-module="board">
+            <img src="./assets/images/pyramid-board.jpg" alt="Цифровой совет директоров и Агенты контроля">
+            <div class="pyramid-scrim"></div>
+            <div class="pyramid-caption">
+              <h3>Совет и Агенты</h3>
+              <p>8 агентов по ролям + контроль серверов каждые 10 мин</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="pyramid-inspector" id="module-inspector" aria-live="polite">
+          <div>
+            <div class="tabular" id="mod-kicker" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 6px;">Работает (live) · 11 модулей бизнеса</div>
+            <h3 id="mod-title" style="font-size: 1.4rem; font-weight: 500; color: var(--neutral-black); margin-bottom: 10px;">«Радар управления» (Owner’s Radar)</h3>
+            <p id="mod-desc" style="font-size: 0.94rem; line-height: 1.6;">
+              Операционная система бизнеса для собственника и управленческой команды: 11 модулей (Пульс, Производство, Закупки, Продажи, Финансы, HR, Безопасность, Проверка договоров, Дисциплина, Моделирование, ИИ-ассистент). Ежедневный брифинг с 10 сигналами, стресс-тесты до −40% и 6 слайдеров моделирования стоимости бизнеса.
+            </p>
+          </div>
+          <div style="border-left: 1px solid var(--hairline-light); padding-left: 24px;">
+            <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 6px;">Ключевой показатель</div>
+            <div id="mod-metric" class="tabular" style="font-size: 1.5rem; font-weight: 500; color: var(--neutral-black); margin-bottom: 14px;">60 сек · +73% прибыли</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="#contacts" class="pill-btn pill-black">Запросить демо</a>
+              <a href="https://axioma-ai.ru/presentations/axioma-radar-presentation-ru.pdf" id="mod-pdf" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline">PDF</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Complete 8-Product Liquid Glass Bento (Obsidian Ambient) -->
+        <div class="catalog-block">
+          <div class="lg-catalog-stage">
+            <div class="lg-catalog-head">
+              <div>
+                <h3 class="lg-catalog-title">Полный каталог решений (8 продуктов)</h3>
+                <p class="lg-catalog-sub">Живые модули в закрытом контуре компании — работают автономно или внутри единого «Радара управления».</p>
+              </div>
+              <a href="https://axioma-ai.ru/presentations/axioma-company-presentation-ru.pdf" target="_blank" rel="noopener noreferrer" class="lg-head-pdf">Презентация о продуктах (PDF) →</a>
+            </div>
+
+            <div class="lg-catalog-grid">
+              <!-- Flagship: Owner's Radar -->
+              <article class="lg-card is-flagship catalog-item" data-product="owners-radar" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill">Live · Флагман</span>
+                  <span class="lg-prod-tag tabular">11 модулей · 10 сигналов за 24 ч</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-radar-grid">
+                    <div class="mini-pane">
+                      <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                        <span style="font-size:0.7rem; color:rgba(255,255,255,0.65);">Пульс 08:00 · Выручка</span>
+                        <span class="tabular" style="font-size:0.72rem; color:#34D399;">+12,4%</span>
+                      </div>
+                      <div class="tabular" style="font-size:1.3rem; font-weight:500; color:#fff;">847 млн ₽</div>
+                      <svg viewBox="0 0 220 44" fill="none" preserveAspectRatio="none" style="width:100%; height:42px; display:block;">
+                        <path d="M2 36 L34 31 L64 34 L96 22 L128 24 L158 14 L188 10 L218 4 L218 44 L2 44 Z" fill="rgba(52,211,153,0.18)" />
+                        <path d="M2 36 L34 31 L64 34 L96 22 L128 24 L158 14 L188 10 L218 4" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+
+                    <div class="mini-pane">
+                      <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                        <span style="font-size:0.7rem; color:rgba(255,255,255,0.65);">Моделирование EBITDA</span>
+                        <span class="tabular" style="font-size:0.72rem; color:#fff;">10,5 млрд ₽</span>
+                      </div>
+                      <div style="display:flex; flex-direction:column; gap:10px;">
+                        <div class="mini-slider-row"><span>Маржа</span><div class="mini-slider-track"><div class="mini-slider-fill" style="width:74%;"></div></div><span class="tabular">+5%</span></div>
+                        <div class="mini-slider-row"><span>Out-of-Stock</span><div class="mini-slider-track"><div class="mini-slider-fill" style="width:48%;"></div></div><span class="tabular">−68%</span></div>
+                        <div class="mini-slider-row"><span>Стресс-тест</span><div class="mini-slider-track"><div class="mini-slider-fill" style="width:60%;"></div></div><span class="tabular">−40%</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">Радар управления</h4>
+                  <p class="lg-prod-desc">Операционная система собственника: утренний срез потерь в рублях и с именем ответственного, контроль 5 ковенантов и 6 слайдеров оценки стоимости бизнеса.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">60 сек · +73% прибыли</span>
+                  <span class="lg-prod-actions">
+                    <a href="https://axioma-ai.ru/presentations/axioma-radar-presentation-ru.pdf" target="_blank" rel="noopener noreferrer" class="lg-ext-pill">PDF</a>
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- Digital Board -->
+              <article class="lg-card catalog-item" data-product="digital-board" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill">Live</span>
+                  <span class="lg-prod-tag tabular">8 ролевых агентов</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <svg class="mini-board-svg" viewBox="0 0 260 126" fill="none">
+                    <g stroke="rgba(255,255,255,0.24)" stroke-width="1.2">
+                      <line x1="130" y1="63" x2="54" y2="26" /><line x1="130" y1="63" x2="130" y2="18" />
+                      <line x1="130" y1="63" x2="206" y2="26" /><line x1="130" y1="63" x2="226" y2="63" />
+                      <line x1="130" y1="63" x2="206" y2="100" /><line x1="130" y1="63" x2="130" y2="108" />
+                      <line x1="130" y1="63" x2="54" y2="100" /><line x1="130" y1="63" x2="34" y2="63" />
+                    </g>
+                    <rect x="98" y="47" width="64" height="32" rx="16" fill="#FFFFFF" />
+                    <text x="130" y="67" text-anchor="middle" fill="#000000" font-size="10.5" font-weight="500">СОВЕТ</text>
+                    <g font-size="9.5" font-weight="500" fill="#FFFFFF">
+                      <rect x="30" y="14" width="46" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="53" y="28" text-anchor="middle">CFO</text>
+                      <rect x="107" y="6" width="46" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="130" y="20" text-anchor="middle">COO</text>
+                      <rect x="184" y="14" width="46" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="207" y="28" text-anchor="middle">CRO</text>
+                      <rect x="204" y="52" width="46" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="227" y="66" text-anchor="middle">CIO</text>
+                      <rect x="180" y="90" width="54" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="207" y="104" text-anchor="middle">Право</text>
+                      <rect x="101" y="98" width="58" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="130" y="112" text-anchor="middle">Закупки</text>
+                      <rect x="28" y="90" width="46" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="51" y="104" text-anchor="middle">HR</text>
+                      <rect x="10" y="52" width="46" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.26)" /><text x="33" y="66" text-anchor="middle">СБ</text>
+                    </g>
+                  </svg>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">Цифровой совет директоров</h4>
+                  <p class="lg-prod-desc">Обследование за 3–4 недели, дорожная карта, 8 агентов по ролям и ежемесячное заседание на единых цифрах без найма в штат.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">0 найма · 3–4 нед.</span>
+                  <span class="lg-prod-actions">
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- AXIOMA LAW -->
+              <article class="lg-card catalog-item" data-product="axioma-law" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill is-beta">Бета</span>
+                  <span class="lg-prod-tag tabular">5-канальный консенсус</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-bars">
+                    <div class="mini-bar-row"><span class="tabular">ГК / АПК</span><div class="mini-bar-track"><div class="mini-bar-fill" style="width:94%;"></div></div><span class="tabular">94%</span></div>
+                    <div class="mini-bar-row"><span class="tabular">Пленум ВС</span><div class="mini-bar-track"><div class="mini-bar-fill" style="width:91%;"></div></div><span class="tabular">91%</span></div>
+                    <div class="mini-bar-row"><span class="tabular">Практика</span><div class="mini-bar-track"><div class="mini-bar-fill" style="width:92%;"></div></div><span class="tabular">92%</span></div>
+                  </div>
+                  <div class="mini-foot">
+                    <span class="tabular">7 юрисдикций · 25 отраслей права</span>
+                    <span class="tag-chip is-ok tabular">0 выдумок</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">AXIOMA LAW</h4>
+                  <p class="lg-prod-desc">ИИ-юрист без выдуманных норм: 5-канальная сверка редакций, 22 отрасли экономики и 92,2% точность цитирования.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">92,2% · &lt;5 сек</span>
+                  <span class="lg-prod-actions">
+                    <a href="https://axioma-ai.ru/presentations/axioma-law-presentation-ru.pdf" target="_blank" rel="noopener noreferrer" class="lg-ext-pill">PDF</a>
+                    <a href="./online.html?service=law" class="lg-launch-pill">Запустить →</a>
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- Contract Analytics -->
+              <article class="lg-card catalog-item" data-product="axioma-contract-analytics" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill">Live</span>
+                  <span class="lg-prod-tag tabular">№ 2026667934</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-clauses">
+                    <div class="mini-clause"><span>п. 7.4 · Односторонняя цена</span><span class="tag-chip is-risk">Риск</span></div>
+                    <div class="mini-clause"><span>п. 9.1 · Неустойка 0,5% / день</span><span class="tag-chip is-warn">Правка</span></div>
+                    <div class="mini-clause"><span>п. 11.2 · Арбитраж и подсудность</span><span class="tag-chip is-ok">Эталон</span></div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">Контракт-Аналитика (LAW Corp)</h4>
+                  <p class="lg-prod-desc">Архив договоров, 12 факторов риска с цитатами, корпоративные эталоны и протокол разногласий в Word.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">5 модулей · 4 роли</span>
+                  <span class="lg-prod-actions">
+                    <a href="https://axioma-ai.ru/presentations/axioma-law-presentation-ru.pdf" target="_blank" rel="noopener noreferrer" class="lg-ext-pill">PDF</a>
+                    <a href="./online.html?service=law&amp;tariff=law-contract" class="lg-launch-pill">Запустить →</a>
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- AXIOMA Confer -->
+              <article class="lg-card catalog-item" data-product="axioma-confer" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill is-beta">Бета</span>
+                  <span class="lg-prod-tag tabular">Локальный ASR</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-wave-stack">
+                    <div class="mini-wave-row">
+                      <span class="tabular" style="min-width:64px;">Спикер A</span>
+                      <div class="mini-wave"><i style="height:35%"></i><i style="height:80%"></i><i style="height:55%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:50%"></i><i style="height:75%"></i></div>
+                      <span class="tabular">01:14</span>
+                    </div>
+                    <div class="mini-wave-row">
+                      <span class="tabular" style="min-width:64px;">Спикер B</span>
+                      <div class="mini-wave is-muted"><i style="height:25%"></i><i style="height:65%"></i><i style="height:90%"></i><i style="height:45%"></i><i style="height:70%"></i><i style="height:85%"></i><i style="height:35%"></i><i style="height:60%"></i><i style="height:45%"></i></div>
+                      <span class="tabular">02:38</span>
+                    </div>
+                  </div>
+                  <div class="mini-foot">
+                    <span class="tabular">9 тактик · 10 показателей (1–5)</span>
+                    <span class="tag-chip is-ok tabular">4 документа</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">AXIOMA Confer</h4>
+                  <p class="lg-prod-desc">Голосовые отпечатки, 10 показателей с таймкодом, анализ просодики, 9 тактик влияния и сверка обещаний.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">98–100% цитат</span>
+                  <span class="lg-prod-actions">
+                    <a href="https://axioma-ai.ru/presentations/axioma-confer-presentation-ru.pdf" target="_blank" rel="noopener noreferrer" class="lg-ext-pill">PDF</a>
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- Scanner 152-FZ Box -->
+              <article class="lg-card catalog-item" data-product="scanner-152fz-box" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill">Live</span>
+                  <span class="lg-prod-tag tabular">Air-Gap On-Premise</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-enclave">
+                    <div class="mini-enclave-top">
+                      <span>Периметр заказчика</span>
+                      <span class="tabular" style="color:#34D399;">0 внешних API</span>
+                    </div>
+                    <div class="mini-chips tabular">
+                      <div class="mini-chip">82 проверки</div>
+                      <div class="mini-chip">64 модуля</div>
+                      <div class="mini-chip">Ed25519</div>
+                    </div>
+                  </div>
+                  <div class="mini-foot">
+                    <span class="tabular">Нативный скомпилированный код</span>
+                    <span class="tabular" style="font-weight:500; color:#fff;">ОС РФ</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">Сканер 152-ФЗ (Коробка)</h4>
+                  <p class="lg-prod-desc">82 rule-based проверки в 64 модулях без интернета, нативный код без раскрытия исходников, офлайн-ключ Ed25519.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">82 проверки</span>
+                  <span class="lg-prod-actions">
+                    <a href="https://axioma-ai.ru/presentations/scanner-152fz-presentation-ru.pdf" target="_blank" rel="noopener noreferrer" class="lg-ext-pill">PDF</a>
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- Cabinet 152-FZ SaaS -->
+              <article class="lg-card catalog-item" data-product="scanner-152fz-cabinet" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill">Live</span>
+                  <span class="lg-prod-tag tabular">CRM / SIEM · РКН</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-tiers">
+                    <div class="mini-tier"><strong class="tabular">6</strong><span>Экспресс</span></div>
+                    <div class="mini-tier"><strong class="tabular">22</strong><span>Стандарт</span></div>
+                    <div class="mini-tier is-accent"><strong class="tabular">54</strong><span>Deep</span></div>
+                  </div>
+                  <div class="mini-foot">
+                    <span class="tabular">Доска DSAR · Мастер 24/72 ч</span>
+                    <span class="tag-chip is-ok tabular">ZIP РКН</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">Кабинет 152-ФЗ (SaaS)</h4>
+                  <p class="lg-prod-desc">Три глубины аудита (42 по 152-ФЗ + 12 по безопасности), доска DSAR, мастер инцидентов 24/72 ч и ZIP-пакет для РКН.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">8 модулей · 54 проверки</span>
+                  <span class="lg-prod-actions">
+                    <a href="./online.html?service=152fz" class="lg-launch-pill">Проверить →</a>
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+
+              <!-- Control Agents -->
+              <article class="lg-card catalog-item" data-product="axioma-agents" tabindex="0" role="button">
+                <div class="lg-prod-head">
+                  <span class="lg-status-pill">Live</span>
+                  <span class="lg-prod-tag tabular">Read-Only 24/7</span>
+                </div>
+
+                <div class="lg-prod-visual" aria-hidden="true">
+                  <div class="mini-clauses">
+                    <div class="mini-clause"><span>Сверка выгрузок 1С (3 признака)</span><span class="tag-chip is-ok tabular">OK</span></div>
+                    <div class="mini-clause"><span>Мониторинг серверов · 10 мин</span><span class="tag-chip is-ok tabular">99,9%</span></div>
+                    <div class="mini-clause"><span>Разбор встреч · каждые 15 мин</span><span class="tag-chip is-ok tabular">Active</span></div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="lg-prod-title">Агенты контроля</h4>
+                  <p class="lg-prod-desc">Сверка выгрузок 1С с эталоном (3 признака правок задним числом), мониторинг серверов каждые 10 мин и разбор встреч.</p>
+                </div>
+
+                <div class="lg-prod-foot">
+                  <span class="lg-prod-metric tabular">Read-Only · 10 мин</span>
+                  <span class="lg-prod-actions">
+                    <span class="service-more">Подробнее →</span>
+                  </span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Online Self-Service Quick Launch Strip (Variant A Entry) -->
+        <div class="online-quick-strip" id="online-launch">
+          <div class="ql-head">
+            <div>
+              <span class="soft-badge" style="margin-bottom: 12px;">Онлайн-запуск без созвона</span>
+              <h3 style="font-size: clamp(1.5rem, 2.8vw, 2.25rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.12; color: var(--neutral-black);">
+                Загрузите материалы и получите<br>результат на сайте и на e-mail
+              </h3>
+            </div>
+            <p style="max-width: 44ch; font-size: 0.92rem; color: var(--text-muted);">
+              Оформление ИИ-юриста и проверки по 152-ФЗ в выделенном окне с оплатой через ЮKassa (демо) и автоматической отправкой отчёта.
+            </p>
+          </div>
+
+          <div class="ql-grid">
+            <article class="ql-card">
+              <div>
+                <div class="ql-card-top">
+                  <span class="ql-badge is-demo">ИИ-юрист · Демо-тарифы</span>
+                  <span class="ql-price tabular">от 9 900 ₽</span>
+                </div>
+                <h4 style="font-size: 1.25rem; font-weight: 500; color: var(--neutral-black); margin: 12px 0 8px;">AXIOMA LAW и проверка договоров</h4>
+                <p style="font-size: 0.88rem; line-height: 1.55;">
+                  Загрузите договор, претензию или материалы дела (PDF, DOCX). 5-канальная сверка норм на дату без выдуманных статей, заключение и протокол разногласий.
+                </p>
+              </div>
+              <ul class="ql-list">
+                <li><span>Проверка договора (12 факторов риска)</span><strong class="tabular">9 900 ₽</strong></li>
+                <li><span>Правовое заключение по делу</span><strong class="tabular">24 900 ₽</strong></li>
+                <li><span>Заключение + процессуальный пакет</span><strong class="tabular">49 900 ₽</strong></li>
+              </ul>
+              <div class="ql-foot">
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Выдача в окне сервиса + копия на e-mail</span>
+                <a href="./online.html?service=law" class="pill-btn pill-black">Загрузить материалы →</a>
+              </div>
+            </article>
+
+            <article class="ql-card">
+              <div>
+                <div class="ql-card-top">
+                  <span class="ql-badge is-gain">152-ФЗ · Тарифы axioma-ai.ru</span>
+                  <span class="ql-price tabular">от 0 ₽ / 14 900 ₽</span>
+                </div>
+                <h4 style="font-size: 1.25rem; font-weight: 500; color: var(--neutral-black); margin: 12px 0 8px;">Консультация, аудит сайта и документы 152-ФЗ</h4>
+                <p style="font-size: 0.88rem; line-height: 1.55;">
+                  Укажите адрес сайта или загрузите политику ПДн: проверка до 54 модулей с расчётом штрафов по 420-ФЗ и комплект из 7–33 шаблонов DOCX для РКН.
+                </p>
+              </div>
+              <ul class="ql-list">
+                <li><span>Аудит сайта: Экспресс / Стандарт / Deep</span><strong class="tabular">0 / 50 000 / 75 000 ₽</strong></li>
+                <li><span>Пакет документов (7 / 23 / 33 шаблона)</span><strong class="tabular">14 900 / 39 900 / 89 900 ₽</strong></li>
+              </ul>
+              <div class="ql-foot">
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Реестр РКН № 77-26-527195 · чек 54-ФЗ</span>
+                <a href="./online.html?service=152fz" class="pill-btn pill-black">Выбрать проверку или пакет →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Vertical Industry Index -->
+        <div class="industry-split">
+          <div>
+            <h3 style="font-size: 1.5rem; font-weight: 400; letter-spacing: -0.025em; color: var(--neutral-black); margin-bottom: 14px;">
+              Отрасли реального сектора (выручка от 500 млн ₽)
+            </h3>
+            <p id="industry-note" style="font-size: 0.94rem; color: var(--text-primary); line-height: 1.6; max-width: 44ch;">
+              <strong>Агропромышленный сектор (АПК):</strong> оптимизация себестоимости, прогноз урожайности и сырья, контроль закупок и логистики, мониторинг потерь по цепочке. Подтверждённый кейс: +73% прибыли дивизиона за 5 лет.
+            </p>
+          </div>
+
+          <div class="industry-list" role="list" aria-label="Отрасли применения">
+            <button type="button" class="industry-btn is-active" data-ind="agro">Агропромышленный сектор (АПК)</button>
+            <button type="button" class="industry-btn" data-ind="retail">Ретейл и торговые сети</button>
+            <button type="button" class="industry-btn" data-ind="fmcg">Производство и FMCG</button>
+            <button type="button" class="industry-btn" data-ind="finance">Финансы и управленческий учёт</button>
+            <button type="button" class="industry-btn" data-ind="legal">Юридические фирмы и комплаенс</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 5: DARK FLUTED COCKPIT SPLIT (REAL RADAR TELEMETRY)
+         ========================================================= -->
+    <section class="cockpit-fluted-band" id="cockpit" data-theme="dark">
+      <img src="./assets/images/boardroom-fluted.jpg" alt="Совещание руководства за стеклянной перегородкой" class="cockpit-bg">
+      <div class="fluted-overlay" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="wrap cockpit-layout">
+        <div>
+          <h2 class="dark-h2 fade-title">Радар 08:00</h2>
+          <p style="margin-top: 16px; color: rgba(255,255,255,0.82); max-width: 44ch;">
+            Шесть живых контуров операционной системы бизнеса (radar.axioma-ai.ru): финансы, продажи по 8 сетям, дисциплина встреч, индекс исполнения и сценарное моделирование стоимости компании.
+          </p>
+
+          <div class="effortless-tabs" role="tablist" aria-label="Режимы Радара управления">
+            <button type="button" class="ef-tab-btn is-active" role="tab" aria-selected="true" data-ctab="pulse">• Весь бизнес</button>
+            <button type="button" class="ef-tab-btn" role="tab" aria-selected="false" data-ctab="covenants">Ковенанты и сети</button>
+            <button type="button" class="ef-tab-btn" role="tab" aria-selected="false" data-ctab="discipline">Совещания и директора</button>
+            <button type="button" class="ef-tab-btn" role="tab" aria-selected="false" data-ctab="scenario">Сценарии (10,5 млрд)</button>
+            <button type="button" class="ef-tab-btn" role="tab" aria-selected="false" data-ctab="dispatch">Поручения в 1С</button>
+          </div>
+        </div>
+
+        <div class="floating-white-cockpit">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--hairline-light);">
+            <strong style="font-weight: 500; color: var(--neutral-black);">РАДАР УПРАВЛЕНИЯ · LIVE, radar.axioma-ai.ru</strong>
+            <span class="tabular" style="font-size: 0.78rem; color: var(--text-muted);">11 модулей · ответ 60 сек</span>
+          </div>
+
+          <!-- Pane 1: Business Pulse -->
+          <div class="ef-pane is-active" id="ef-pulse" role="tabpanel">
+            <div class="ef-kv-grid">
+              <div class="ef-metric-block">
+                <div style="font-size: 0.78rem; color: var(--text-muted);">Операционная система бизнеса</div>
+                <div class="ef-metric-num tabular" style="color: var(--status-gain);">847 млн ₽ <span style="font-size: 0.9rem;">(+12,4%)</span></div>
+                <div class="ef-row"><span>AI-решений в день</span><strong class="tabular">47/день (+18%)</strong></div>
+                <div class="ef-row"><span>Стоимость бизнеса (оценка)</span><strong class="tabular">10,5 млрд ₽</strong></div>
+                <div class="ef-row"><span>Сценарный рычаг (цены +5%)</span><strong class="tabular" style="color: var(--status-gain);">+18 млн EBITDA/мес</strong></div>
+              </div>
+
+              <div class="ef-metric-block">
+                <div style="font-size: 0.78rem; color: var(--text-muted);">Финансовая прочность и сбыт</div>
+                <div class="ef-metric-num tabular" style="color: var(--neutral-black);">2,94× <span style="font-size: 0.9rem; color: var(--text-muted);">Долг/EBITDA</span></div>
+                <div class="ef-row"><span>Норматив банка</span><strong class="tabular">3,5×</strong></div>
+                <div class="ef-row"><span>Запас денег (Cash Runway)</span><strong class="tabular">45 дней</strong></div>
+                <div class="ef-row"><span>LFL тренд (8 сетей, 12 мес.)</span><strong class="tabular" style="color: var(--status-gain);">+4,2%</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 2: Covenants & Networks -->
+          <div class="ef-pane" id="ef-covenants" role="tabpanel">
+            <div style="margin-top: 18px;">
+              <div class="ef-row" style="border-top: none; margin-top: 0;"><span>Финансовая прочность · Долг / EBITDA</span><strong class="tabular">2,94× (норма 3,5×)</strong></div>
+              <div class="ef-row"><span>Запас денежных средств (Cash Runway)</span><strong class="tabular">45 дней в запасе</strong></div>
+              <div class="ef-row"><span>Продажи по 8 сетям · LFL тренд за 12 мес.</span><strong class="tabular" style="color: var(--status-gain);">+4,2%</strong></div>
+              <div class="ef-row"><span>Алерт коммерции · ТС-1 конверсия</span><strong class="tabular" style="color: var(--status-loss);">−18% (алерт!)</strong></div>
+            </div>
+          </div>
+
+          <!-- Pane 3: Meetings & Execution -->
+          <div class="ef-pane" id="ef-discipline" role="tabpanel">
+            <div style="margin-top: 18px;">
+              <div class="ef-row" style="border-top: none; margin-top: 0;"><span>Совещания · Решения с ответственным</span><strong class="tabular" style="color: var(--status-warn);">62% (ниже нормы)</strong></div>
+              <div class="ef-row"><span>Поручения, закрытые в срок</span><strong class="tabular" style="color: var(--status-gain);">94% (норма)</strong></div>
+              <div class="ef-row"><span>Исполнение задач · Индекс по директорам</span><strong class="tabular">78% (было 85%)</strong></div>
+              <div class="ef-row"><span>Просроченные задачи в контуре</span><strong class="tabular" style="color: var(--status-loss);">8 задач (3 критичных)</strong></div>
+            </div>
+          </div>
+
+          <!-- Pane 4: Scenario Modeling -->
+          <div class="ef-pane" id="ef-scenario" role="tabpanel">
+            <div style="margin-top: 18px; padding: 18px; background: var(--surface-badge); border-radius: 10px;">
+              <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 6px;">Решение до ошибки · 6 слайдеров моделирования</div>
+              <div style="font-size: 1.15rem; font-weight: 500; color: var(--neutral-black); margin-bottom: 12px;">
+                При росте отпускных цен +5% → +18 млн ₽ EBITDA в месяц · Оценка бизнеса 10,5 млрд ₽
+              </div>
+              <div style="font-size: 0.88rem; line-height: 1.55; padding-top: 12px; border-top: 1px solid var(--hairline-light);">
+                Причинно-следственный граф связывает управленческие решения со сдвигом EBITDA и проверяет устойчивость ковенантов при стресс-тестах до −40% выручки за 30 секунд.
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 5: Dispatch -->
+          <div class="ef-pane" id="ef-dispatch" role="tabpanel">
+            <div style="margin-top: 12px;">
+              <div class="ef-dispatch-row">
+                <div>
+                  <div style="font-weight: 500; color: var(--neutral-black);">ТС-1 конверсия −18% (алерт по 8 торговым сетям)</div>
+                  <div class="tabular" style="font-size: 0.8rem; color: var(--status-loss);">Отклонение зафиксировано в 08:00</div>
+                </div>
+                <button type="button" class="ef-dispatch-btn">Передать поручение в 1С</button>
+              </div>
+              <div class="ef-dispatch-row">
+                <div>
+                  <div style="font-weight: 500; color: var(--neutral-black);">3 критичных просроченных поручения (Индекс 78%)</div>
+                  <div class="tabular" style="font-size: 0.8rem; color: var(--status-warn);">Эскалация по регламенту</div>
+                </div>
+                <button type="button" class="ef-dispatch-btn">Поставить на контроль</button>
+              </div>
+              <div class="ef-dispatch-row" style="border-bottom: none;">
+                <div>
+                  <div style="font-weight: 500; color: var(--neutral-black);">Просрочка дебиторки +38% (лимит и претензия к 20-му)</div>
+                  <div class="tabular" style="font-size: 0.8rem; color: var(--neutral-black);">Цифровой совет директоров · Заседание № 7</div>
+                </div>
+                <button type="button" class="ef-dispatch-btn">Зафиксировать в протокол</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 6: ORBITAL SEMICIRCLE ARC + 5 RUSSIAN OS CERTIFICATES
+         ========================================================= -->
+    <section class="band-light" id="enclave" data-theme="light">
+      <div class="wrap orbital-stage">
+        <h2 class="display-h2">Закрытый контур и российские ОС</h2>
+        <p style="margin: 16px auto 0; max-width: 62ch; color: var(--text-primary);">
+          При развёртывании в контуре заказчика данные и модели остаются на ваших серверах без обращений во внешние облака. Подтверждённая технологическая совместимость с 5 отечественными операционными системами.
+        </p>
+
+        <div class="orbital-arc-wrap">
+          <svg class="orbital-svg" viewBox="0 0 820 200" aria-hidden="true">
+            <path d="M 30 185 A 380 155 0 0 1 790 185" fill="none" stroke="rgba(0,0,0,0.16)" stroke-width="1"/>
+            <circle cx="96" cy="100" r="15" fill="#000000"/>
+            <text x="96" y="104" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="JetBrains Mono, monospace">01</text>
+            <circle cx="280" cy="40" r="15" fill="#F3F4F4" stroke="rgba(0,0,0,0.22)"/>
+            <text x="280" y="44" text-anchor="middle" fill="#000000" font-size="11" font-family="JetBrains Mono, monospace">02</text>
+            <circle cx="540" cy="40" r="15" fill="#F3F4F4" stroke="rgba(0,0,0,0.22)"/>
+            <text x="540" y="44" text-anchor="middle" fill="#000000" font-size="11" font-family="JetBrains Mono, monospace">03</text>
+            <circle cx="724" cy="100" r="15" fill="#F3F4F4" stroke="rgba(0,0,0,0.22)"/>
+            <text x="724" y="104" text-anchor="middle" fill="#000000" font-size="11" font-family="JetBrains Mono, monospace">04</text>
+          </svg>
+
+          <div class="orbital-nodes" role="tablist" aria-label="Уровни архитектуры On-Premise">
+            <button type="button" class="orbital-node-btn is-active" data-arc="lock">
+              <div class="tabular" style="font-size: 0.78rem;">01 · Изоляция</div>
+              <div style="font-weight: 500; margin-top: 4px;">Ed25519 Air-Gap</div>
+              <div class="node-sub">Офлайн-лицензия</div>
+            </button>
+            <button type="button" class="orbital-node-btn" data-arc="bus">
+              <div class="tabular" style="font-size: 0.78rem;">02 · Источники</div>
+              <div style="font-weight: 500; margin-top: 4px;">1С / SAP / CRM</div>
+              <div class="node-sub">Read-Only доступ</div>
+            </button>
+            <button type="button" class="orbital-node-btn" data-arc="nvme">
+              <div class="tabular" style="font-size: 0.78rem;">03 · Верификация</div>
+              <div style="font-weight: 500; margin-top: 4px;">Без галлюцинаций</div>
+              <div class="node-sub">5-канальный консенсус</div>
+            </button>
+            <button type="button" class="orbital-node-btn" data-arc="os">
+              <div class="tabular" style="font-size: 0.78rem;">04 · Реестр РФ</div>
+              <div style="font-weight: 500; margin-top: 4px;">5 российских ОС</div>
+              <div class="node-sub">РКН № 77-26-527195</div>
+            </button>
+          </div>
+
+          <div class="orbital-detail-card" id="arc-detail">
+            <div class="tabular" id="arc-kicker" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 6px;">Протокол Ed25519 Air-Gap · Нативный скомпилированный код</div>
+            <h3 id="arc-title" style="font-size: 1.25rem; font-weight: 500; color: var(--neutral-black); margin-bottom: 8px;">Развёртывание в изолированной сети без доступа в интернет</h3>
+            <p id="arc-desc" style="font-size: 0.92rem; line-height: 1.6;">
+              Коробочные решения и контур «Радара управления» поставляются в инфраструктуру заказчика, привязываются к серверу и активируются офлайн-ключом Ed25519. По договору возможна работа как в полностью изолированном контуре, так и с выбранной языковой моделью внутри периметра РФ.
+            </p>
+          </div>
+        </div>
+
+        <!-- Exact 5 Russian OS Compatibility Certificates -->
+        <div class="os-certs-grid" aria-label="Сертификаты совместимости с российскими ОС">
+          <div class="os-cert-card">
+            <strong>РусБИТех-Астра — Astra Linux SE 1.8</strong>
+            <div style="color: var(--text-muted); margin-top: 4px;">Сертификаты № 34590/2026 (12.08.2026) и № 34592/2026 (17.08.2026), уровень «Базовый».</div>
+          </div>
+          <div class="os-cert-card">
+            <strong>Базальт СПО — «Альт Сервер» 11</strong>
+            <div style="color: var(--text-muted); margin-top: 4px;">Сертификаты № 0169/26 (Owner Radar) и № 0170/26 (Scanner Box Edition) на x86_64.</div>
+          </div>
+          <div class="os-cert-card">
+            <strong>НТЦ ИТ РОСА — РОСА «Хром» 12</strong>
+            <div style="color: var(--text-muted); margin-top: 4px;">Сертификат совместимости № 390-26 (Сервер и Рабочая станция) от 09.07.2026.</div>
+          </div>
+          <div class="os-cert-card">
+            <strong>РЕД СОФТ — РЕД ОС 8</strong>
+            <div style="color: var(--text-muted); margin-top: 4px;">Сертификаты технологической совместимости Owner Radar и Box Edition от 06.07.2026.</div>
+          </div>
+          <div class="os-cert-card">
+            <strong>АЛМИ Партнер — «АльтерОС»</strong>
+            <div style="color: var(--text-muted); margin-top: 4px;">Сертификаты совместимости Owner Radar и AXIOMA Scanner Box Edition от 15.07.2026.</div>
+          </div>
+          <div class="os-cert-card">
+            <strong>Интеллектуальная собственность</strong>
+            <div style="color: var(--text-muted); margin-top: 4px;">8 программ в реестре Роспатента (в т.ч. Axioma Law Corp № 2026667934 от 09.07.2026).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 7: SERVICES & TAX DEFENSE + ALL 5 CASES + ROI + TEAM
+         ========================================================= -->
+    <section class="band-light" id="services" style="border-top: 1px solid var(--hairline-light);" data-theme="light">
+      <div class="wrap">
+        <div class="split-header" style="margin-bottom: 12px;">
+          <h2 class="display-h2">9 услуг в трёх<br>направлениях.</h2>
+          <p style="font-size: 1rem; color: var(--text-primary); line-height: 1.55;">
+            От 14-дневного аудита процессов и налоговой защиты перед ФНС до развёртывания локальных LLM и систем управления в закрытом контуре.
+          </p>
+        </div>
+
+        <div class="services-tabs" role="tablist" aria-label="Направления услуг">
+          <button type="button" class="service-tab-btn is-active" data-sgroup="diag">Диагностика и налоговая защита (5)</button>
+          <button type="button" class="service-tab-btn" data-sgroup="strat">Стратегия и системы управления (2)</button>
+          <button type="button" class="service-tab-btn" data-sgroup="impl">Внедрение и On-Premise ИИ (2)</button>
+        </div>
+
+        <div id="services-container" class="services-grid"></div>
+
+        <!-- Official FNS Tax Defense Statistics Block -->
+        <div style="margin-top: 32px; padding: 28px; border-radius: var(--radius-card); background: var(--surface-badge);">
+          <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; align-items: baseline;">
+            <h3 style="font-size: 1.25rem; font-weight: 500; color: var(--neutral-black);">Налоговое сопровождение: от требования ФНС до арбитражного суда</h3>
+            <span style="font-size: 0.78rem; color: var(--text-muted);">Источники: ФНС России 2023–2025, форма № 2-НК</span>
+          </div>
+          <div class="fns-stats-row">
+            <div class="fns-stat">
+              <div class="tabular" style="font-size: 1.65rem;">89,8%</div>
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.72); margin-top: 6px;">суммы требований суды разрешили в пользу ФНС (2025; было 84,7%)</div>
+            </div>
+            <div class="fns-stat">
+              <div class="tabular" style="font-size: 1.65rem;">98%</div>
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.72); margin-top: 6px;">выездных проверок организаций выявили нарушения (2024–2025)</div>
+            </div>
+            <div class="fns-stat">
+              <div class="tabular" style="font-size: 1.65rem;">94 / 120 млн ₽</div>
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.72); margin-top: 6px;">средние доначисления налогов на 1 проверку по РФ и Москве (2025)</div>
+            </div>
+            <div class="fns-stat">
+              <div class="tabular" style="font-size: 1.65rem;">5 068 (+13%)</div>
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.72); margin-top: 6px;">выездных проверок за 2025 г. (против 4 500 в 2024 г.)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 8: ALL 5 CASE STUDIES + ROI CALCULATOR + PARTNER RESTART
+         ========================================================= -->
+    <section class="band-light" id="proof" style="border-top: 1px solid var(--hairline-light);" data-theme="light">
+      <div class="wrap">
+        <div class="filter-bar" role="tablist" aria-label="Все 5 кейсов AXIOMA AI">
+          <button type="button" class="filter-tab is-active" data-case="owner-radar">• Агрохолдинг (+73%)</button>
+          <button type="button" class="filter-tab" data-case="agroholding">Агрохолдинг (5 баз 1С)</button>
+          <button type="button" class="filter-tab" data-case="fmcg-data-control">FMCG (контроль данных)</button>
+          <button type="button" class="filter-tab" data-case="owner-radar-cfo">Модельный: CFO (5 дней)</button>
+          <button type="button" class="filter-tab" data-case="whitelabel-152fz-law">Модельный: Юрфирма 152-ФЗ</button>
+        </div>
+
+        <div class="proof-split">
+          <div>
+            <span class="soft-badge" id="case-kind">Реальный кейс · Агрохолдинг</span>
+            <h2 class="display-h2" id="case-head">Анализ продаж занимал 3–4 дня. Теперь — 60 секунд.</h2>
+            <div class="kpi-duo">
+              <div class="kpi-black">
+                <div style="font-size: 0.82rem; color: rgba(255,255,255,0.72);" id="case-k1-label">прибыль дивизиона за 5 лет</div>
+                <div class="kpi-big-val tabular" id="case-k1-val">+73%</div>
+              </div>
+              <div class="kpi-gray">
+                <div style="font-size: 0.82rem; color: var(--text-muted);" id="case-k2-label">вместо 3–4 дней анализа продаж</div>
+                <div class="kpi-big-val tabular" id="case-k2-val">60 сек</div>
+              </div>
+            </div>
+            <div style="margin-top: 20px;">
+              <button type="button" class="pill-btn pill-outline" id="open-case-btn">Читать полный разбор кейса →</button>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+            <p id="case-copy" style="font-size: 1rem; line-height: 1.65;">
+              Дивизион агрохолдинга, которым основатель AXIOMA AI руководил как CEO группы (2020–2025). Подключены 5 учётных систем; срез по подразделениям готов к 8:00 утра; точность прогноза первого года — 96–98%, автоматизация аналитики — 90%.
+            </p>
+            <div class="photo-card-frame" style="max-height: 290px;">
+              <img src="./assets/images/case-proof.jpg" alt="Операционный центр и производственный комплекс агрохолдинга">
+            </div>
+          </div>
+        </div>
+
+        <!-- Conservative ROI Calculator -->
+        <div class="roi-box">
+          <div>
+            <span class="soft-badge">Калькулятор окупаемости</span>
+            <h3 style="font-size: 1.75rem; font-weight: 400; letter-spacing: -0.03em; color: var(--neutral-black); margin-bottom: 24px;">
+              Консервативный расчёт эффекта к EBITDA
+            </h3>
+
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+              <div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem;">
+                  <label for="ef-rev">Годовой оборот компании</label>
+                  <span class="tabular" id="ef-rev-val" style="color: var(--neutral-black); font-weight: 500;">3,5 млрд ₽/год</span>
+                </div>
+                <input type="range" id="ef-rev" class="range-light" min="0.5" max="30" step="0.5" value="3.5">
+              </div>
+
+              <div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem;">
+                  <label for="ef-staff">Численность финансистов, аналитиков и ПЭО</label>
+                  <span class="tabular" id="ef-staff-val" style="color: var(--neutral-black); font-weight: 500;">15 специалистов</span>
+                </div>
+                <input type="range" id="ef-staff" class="range-light" min="3" max="60" step="1" value="15">
+              </div>
+
+              <div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem;">
+                  <label for="ef-sys">Количество учётных баз (1С, SAP, CRM, ERP)</label>
+                  <span class="tabular" id="ef-sys-val" style="color: var(--neutral-black); font-weight: 500;">4 системы</span>
+                </div>
+                <input type="range" id="ef-sys" class="range-light" min="1" max="12" step="1" value="4">
+              </div>
+            </div>
+          </div>
+
+          <div class="roi-result-card">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px;">Прогнозируемый эффект к EBITDA</div>
+              <div class="tabular" id="ef-total-out" style="font-size: clamp(2rem, 4vw, 2.9rem); color: var(--neutral-black); letter-spacing: -0.04em; margin-bottom: 16px;">+83,8 млн ₽/год</div>
+              <div class="ef-row"><span>Сокращение Out-of-Stock и неликвидов</span><strong class="tabular" id="ef-oos-out">63,0 млн ₽</strong></div>
+              <div class="ef-row"><span>Автоматизация аналитики ПЭО (90%)</span><strong class="tabular" id="ef-labor-out">16,2 млн ₽</strong></div>
+              <div class="ef-row"><span>Предотвращение кассовых разрывов и штрафов</span><strong class="tabular" id="ef-risk-out">4,6 млн ₽</strong></div>
+              <div class="ef-row"><span>Ориентир ROI / срок окупаемости</span><strong class="tabular" id="ef-payback-out">320% · 4,8 мес.</strong></div>
+            </div>
+            <a href="#contacts" class="pill-btn pill-black" style="width: 100%;">Запросить расчёт на ваших данных</a>
+          </div>
+        </div>
+
+        <!-- Founder & Technology Partner RESTART -->
+        <div class="team-split">
+          <div>
+            <h3 style="font-size: 1.85rem; font-weight: 400; letter-spacing: -0.03em; color: var(--neutral-black); margin-bottom: 16px;">
+              Основатель и технологический партнёр РЕСТАРТ
+            </h3>
+            <p style="font-size: 0.96rem; line-height: 1.65; margin-bottom: 20px;">
+              Алексей Иванович Ткачёв — более 20 лет в операционном управлении группами компаний, экс-CEO крупного агрохолдинга (2020–2025). Основал ООО «Аксиома ИИ» в 2025 году.
+            </p>
+            <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+              <img src="./assets/images/founder-tkachev.jpg" alt="Алексей Иванович Ткачёв" class="founder-avatar">
+              <div>
+                <div style="font-weight: 500; color: var(--neutral-black);">Алексей Иванович Ткачёв</div>
+                <div style="font-size: 0.84rem; color: var(--text-muted);">
+                  <a href="https://www.linkedin.com/in/tkachev-ai/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">LinkedIn</a> ·
+                  <a href="https://t.me/Ruskem" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Telegram @Ruskem</a> · ВЭФ 2023–2025
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 12px;">
+              Технологический партнёр <strong>РЕСТАРТ</strong> (<a href="https://restart.re/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">restart.re</a>) и совместимые ОС
+            </div>
+            <div class="partners-table">
+              <div class="partner-cell"><strong>AXIOMA AI:</strong> 152-ФЗ, LAW, правовой комплаенс</div>
+              <div class="partner-cell"><strong>РЕСТАРТ:</strong> ФСТЭК, КИИ, SIEM/SOAR, ERP/SAP</div>
+              <div class="partner-cell">РусБИТех-Астра (Astra Linux SE 1.8)</div>
+              <div class="partner-cell">Базальт СПО («Альт Сервер» 11)</div>
+              <div class="partner-cell">НТЦ ИТ РОСА (РОСА «Хром» 12)</div>
+              <div class="partner-cell">РЕД СОФТ (РЕД ОС 8) · АЛМИ («АльтерОС»)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 9: KNOWLEDGE BASE (BLOG, 152-FZ HANDBOOK, RESEARCH, NEWS)
+         ========================================================= -->
+    <section class="band-light" id="knowledge" style="border-top: 1px solid var(--hairline-light);" data-theme="light">
+      <div class="wrap">
+        <div class="split-header" style="margin-bottom: 18px;">
+          <h2 class="display-h2">Статьи, справочник 152-ФЗ<br>и исследования.</h2>
+          <div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start;">
+            <p style="font-size: 0.98rem; color: var(--text-primary);">
+              Все публикации с axioma-ai.ru: практические разборы 420-ФЗ и запросов субъектов ПДн, 5 руководств справочника 152-ФЗ, 6 отраслевых исследований и лента новостей ИИ.
+            </p>
+            <a href="./articles.html" class="pill-btn pill-black">Открыть всю базу знаний (26 публикаций) →</a>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="kb-tabs" role="tablist" aria-label="Категории публикаций">
+          <button type="button" class="filter-tab is-active" data-kb="blog">• Блог (3)</button>
+          <button type="button" class="filter-tab" data-kb="handbook">Справочник 152-ФЗ (5)</button>
+          <button type="button" class="filter-tab" data-kb="research">Исследования (6)</button>
+          <button type="button" class="filter-tab" data-kb="ai-russia">ИИ в России (6)</button>
+          <button type="button" class="filter-tab" data-kb="news">Мировые новости AI (6)</button>
+        </div>
+
+        <div class="kb-grid" id="kb-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 10: NEXT STEPS ACCORDION + FAQ
+         ========================================================= -->
+    <section class="band-light" id="steps" data-nav-group="knowledge" style="padding-top: 0;" data-theme="light">
+      <div class="wrap">
+        <div class="steps-split">
+          <div>
+            <h2 class="display-h2" style="margin-bottom: 28px;">Следующие шаги</h2>
+
+            <div class="acc-item is-open">
+              <button type="button" class="acc-head" aria-expanded="true">
+                <span><span class="tabular" style="color: var(--text-muted); margin-right: 12px;">01</span>Экспресс-диагностика и 152-ФЗ</span>
+                <span class="circle-btn" aria-hidden="true">−</span>
+              </button>
+              <div class="acc-body">
+                Бесплатная проверка сайта по 6 базовым модулям за 5 минут (или до 54 модулей в кабинете) и демонстрация «Радара управления» на вашей отрасли.
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-head" aria-expanded="false">
+                <span><span class="tabular" style="color: var(--text-muted); margin-right: 12px;">02</span>Цифровизация данных (1С, SAP, CRM)</span>
+                <span class="circle-btn" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-body">
+                Подключение учётных систем (1С, SAP, Битрикс24, AmoCRM, ERP, Excel) в единую базу и согласование стандартов данных под NDA.
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-head" aria-expanded="false">
+                <span><span class="tabular" style="color: var(--text-muted); margin-right: 12px;">03</span>Перестройка регламентов и пилот</span>
+                <span class="circle-btn" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-body">
+                Запуск на ваших серверах или в выделенном ЦОД РФ (Astra Linux, РЕД ОС, РОСА, АльтерОС, Альт), подключение ролевых агентов и утренних срезов к 08:00.
+              </div>
+            </div>
+          </div>
+
+          <div class="diagnostic-preview">
+            <div style="display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--text-muted-dark); margin-bottom: 18px;">
+              <span>Материалы и инструменты</span>
+              <span class="tabular">axioma-ai.ru</span>
+            </div>
+            <div style="font-size: 1.2rem; font-weight: 400; margin-bottom: 20px;">
+              Полезные документы и проверки перед внедрением
+            </div>
+            <div style="border-top: 1px solid var(--hairline-dark);">
+              <a href="./online.html?service=152fz" style="padding: 12px 0; border-bottom: 1px solid var(--hairline-dark); display: flex; justify-content: space-between; font-size: 0.88rem;">
+                <span>Онлайн-проверка сайта и документы 152-ФЗ</span>
+                <span class="tabular" style="color: var(--text-muted-dark);">от 0 ₽ →</span>
+              </a>
+              <a href="./online.html?service=law" style="padding: 12px 0; border-bottom: 1px solid var(--hairline-dark); display: flex; justify-content: space-between; font-size: 0.88rem;">
+                <span>Онлайн-разбор договора и дела · AXIOMA LAW</span>
+                <span class="tabular" style="color: var(--text-muted-dark);">Запустить →</span>
+              </a>
+              <a href="https://axioma-ai.ru/docs/checklist-ai-readiness.pdf" target="_blank" rel="noopener noreferrer" style="padding: 12px 0; border-bottom: 1px solid var(--hairline-dark); display: flex; justify-content: space-between; font-size: 0.88rem;">
+                <span>Чек-лист готовности компании к ИИ (PDF)</span>
+                <span class="tabular" style="color: var(--text-muted-dark);">Скачать →</span>
+              </a>
+              <a href="https://axioma-ai.ru/quiz" target="_blank" rel="noopener noreferrer" style="padding: 12px 0; border-bottom: 1px solid var(--hairline-dark); display: flex; justify-content: space-between; font-size: 0.88rem;">
+                <span>ИИ-тест потенциала (5–8 вопросов)</span>
+                <span class="tabular" style="color: var(--text-muted-dark);">Пройти →</span>
+              </a>
+              <a href="./articles.html" style="padding: 12px 0; display: flex; justify-content: space-between; font-size: 0.88rem;">
+                <span>Справочник 152-ФЗ (51 проверка, штрафы, суд)</span>
+                <span class="tabular" style="color: var(--text-muted-dark);">Открыть →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq-split" id="faq">
+          <div>
+            <h2 style="font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 400; letter-spacing: -0.04em; color: #D0D4DA; line-height: 0.95;">FAQ</h2>
+          </div>
+
+          <div>
+            <div class="faq-row">
+              <div style="font-weight: 500; color: var(--neutral-black); margin-bottom: 6px;">• Как AXIOMA AI отличается от ChatGPT, Claude и классических BI (Power BI)?</div>
+              <div style="font-size: 0.92rem; line-height: 1.6;">Мы не продаём API-доступ к языковой модели. Продукты подключаются к 1С, SAP, Битрикс24 и AmoCRM, интерпретируют отклонения в рублях (а не просто строят графики) и при развёртывании в контуре заказчика не отправляют данные за периметр.</div>
+            </div>
+            <div class="faq-row">
+              <div style="font-weight: 500; color: var(--neutral-black); margin-bottom: 6px;">• Выдумывает ли AXIOMA LAW нормы права?</div>
+              <div style="font-size: 0.92rem; line-height: 1.6;">Нет. Нормы берутся из выверенной базы, каждая ссылка проверяется на действующую редакцию, работает 5-канальный консенсус; точность цитирования на внутреннем бенчмарке — 92,2%.</div>
+            </div>
+            <div class="faq-row">
+              <div style="font-weight: 500; color: var(--neutral-black); margin-bottom: 6px;">• Чем отличаются коробочная версия и SaaS-кабинет 152-ФЗ?</div>
+              <div style="font-size: 0.92rem; line-height: 1.6;">Коробочная версия работает в закрытом или air-gapped контуре (82 проверки в 64 модулях, ключ Ed25519). SaaS-кабинет — облачная среда постоянного контроля (Экспресс 6, Стандарт 22, Deep 54, доска DSAR, мастер инцидентов 24/72 ч, пакет доказательств РКН).</div>
+            </div>
+            <div class="faq-row">
+              <div style="font-weight: 500; color: var(--neutral-black); margin-bottom: 6px;">• Для какого масштаба бизнеса подходят решения AXIOMA AI?</div>
+              <div style="font-size: 0.92rem; line-height: 1.6;">Для компаний реального сектора с выручкой от 500 млн ₽ в год (АПК, производство, ретейл, финансы, юрфирмы).</div>
+            </div>
+            <div class="faq-row">
+              <div style="font-weight: 500; color: var(--neutral-black); margin-bottom: 6px;">• Как подтверждено импортозамещение и соответствие 152-ФЗ?</div>
+              <div style="font-size: 0.92rem; line-height: 1.6;">ООО «Аксиома ИИ» включено в реестр операторов ПДн РКН (№ 77-26-527195 от 15.01.2026), имеет 8 свидетельств Роспатента и сертификаты с Astra Linux SE 1.8, Альт Сервер 11, РОСА «Хром» 12, РЕД ОС 8 и АльтерОС.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 11: CONTACTS FORM CARD + DARK GLASS GRID + LEGAL FOOTER
+         ========================================================= -->
+    <section class="contacts-band" id="contacts" data-theme="dark">
+      <div class="fluted-overlay" aria-hidden="true" style="opacity: 0.45;"></div>
+
+      <div class="wrap">
+        <h2 class="dark-h2">Контакты</h2>
+
+        <div class="contacts-grid">
+          <div class="white-form-card">
+            <h3 style="font-size: 1.25rem; font-weight: 500; color: var(--neutral-black); margin-bottom: 20px;">Запросить демо и расчёт для вашей отрасли</h3>
+
+            <form id="ef-contact-form" novalidate>
+              <div class="ef-input-grid">
+                <div class="ef-field">
+                  <label for="e-name">Имя руководителя и должность *</label>
+                  <input type="text" id="e-name" placeholder="Сергей Волков, Генеральный директор" required>
+                </div>
+                <div class="ef-field">
+                  <label for="e-contact">E-mail, телефон или Telegram *</label>
+                  <input type="text" id="e-contact" placeholder="info@company.ru или @username" required>
+                </div>
+              </div>
+
+              <div class="ef-field" style="margin-top: 16px;">
+                <label for="e-scope">Интересующее направление</label>
+                <select id="e-scope">
+                  <option value="radar">Радар управления (Owner’s Radar)</option>
+                  <option value="digital-board">Цифровой совет директоров</option>
+                  <option value="law">AXIOMA LAW / Контракт-Аналитика</option>
+                  <option value="152fz">Сканер 152-ФЗ (Коробка / SaaS-кабинет)</option>
+                  <option value="confer">AXIOMA Confer (совещания и переговоры)</option>
+                  <option value="tax">Налоговое сопровождение ФНС и суды</option>
+                </select>
+              </div>
+
+              <div class="ef-field" style="margin-top: 16px;">
+                <label for="e-msg">Подробности задачи — необязательно</label>
+                <textarea id="e-msg" rows="2" placeholder="Количество баз 1С/SAP/CRM, число сотрудников, приоритетный запрос..."></textarea>
+              </div>
+
+              <label style="display: flex; gap: 10px; align-items: flex-start; margin-top: 16px; font-size: 0.78rem; color: var(--text-muted); line-height: 1.45;">
+                <input type="checkbox" id="e-consent-pdn" style="width: 17px; height: 17px; accent-color: #000000; margin-top: 2px; flex-shrink: 0;" required checked>
+                <span>Даю согласие ООО «Аксиома ИИ» (ИНН 9734018505, РКН № 77-26-527195) на обработку имени, e-mail, телефона и текста обращения для ответа на запрос.</span>
+              </label>
+
+              <label style="display: flex; gap: 10px; align-items: flex-start; margin-top: 10px; font-size: 0.78rem; color: var(--text-muted); line-height: 1.45;">
+                <input type="checkbox" id="e-consent-news" style="width: 17px; height: 17px; accent-color: #000000; margin-top: 2px; flex-shrink: 0;">
+                <span>Даю отдельное согласие получать на e-mail новости, акции и материалы AXIOMA AI (опционально).</span>
+              </label>
+
+              <button type="submit" class="pill-btn pill-black" style="width: 100%; margin-top: 20px;">Отправить заявку</button>
+
+              <div id="e-form-status" role="status" style="margin-top: 14px; font-size: 0.86rem; font-weight: 500; display: none;"></div>
+            </form>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between;">
+            <p style="font-size: 1rem; color: rgba(255,255,255,0.82); line-height: 1.65;">
+              Прямой контакт с командой и основателем. Для ответа достаточно имени, контакта и согласия на обработку данных.
+            </p>
+
+            <div class="dark-glass-grid">
+              <a href="mailto:info@axioma-ai.ru" class="glass-tile">
+                <span style="font-size: 0.78rem; color: var(--text-muted-dark);">Электронная почта</span>
+                <span class="tabular" style="font-size: 0.92rem;">info@axioma-ai.ru</span>
+              </a>
+              <a href="https://t.me/Ruskem" target="_blank" rel="noopener noreferrer" class="glass-tile">
+                <span style="font-size: 0.78rem; color: var(--text-muted-dark);">Прямой Telegram</span>
+                <span class="tabular" style="font-size: 0.92rem;">@Ruskem</span>
+              </a>
+              <a href="./articles.html" class="glass-tile">
+                <span style="font-size: 0.78rem; color: var(--text-muted-dark);">Материалы сайта</span>
+                <span style="font-size: 0.92rem;">26 статей и 5 кейсов →</span>
+              </a>
+              <div class="glass-tile">
+                <span style="font-size: 0.78rem; color: var(--text-muted-dark);">Реестр операторов ПДн</span>
+                <span class="tabular" style="font-size: 0.92rem;">РКН № 77-26-527195</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-cta-row">
+          <div>
+            <div class="fade-title" style="font-size: clamp(2.6rem, 6.5vw, 5.2rem); font-weight: 400; letter-spacing: -0.04em; line-height: 0.98;">Обсудим задачу</div>
+            <p style="margin-top: 12px; color: var(--text-muted-dark); max-width: 48ch;">
+              Ответ на любой вопрос о вашем бизнесе — за 60 секунд в закрытом контуре.
+            </p>
+          </div>
+          <a href="./articles.html" class="pill-btn pill-white">Читать все статьи и 152-ФЗ</a>
+        </div>
+
+        <footer class="legal-footer-bar">
+          <div>
+            © 2025–2026 ООО «Аксиома ИИ» · ИНН 9734018505 · ОГРН 1257700443340 · КПП 773401001 · Реестр ПДн РКН № 77-26-527195 от 15.01.2026
+          </div>
+          <div>
+            123290, г. Москва, пр-д Причальный, д. 10, к. 2 ·
+            <a href="https://axioma-ai.ru/privacy" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Политика ПДн</a> ·
+            <a href="https://axioma-ai.ru/terms" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Соглашение</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/data/content.js" defer></script>
+  <script src="./js/data/blocks.js" defer></script>
+  <script src="./js/data/catalog.js" defer></script>
+  <script src="./js/components/liquid-glass-nav.js" defer></script>
+  <script src="./js/components/reader-modal.js" defer></script>
+  <script src="./js/components/tagline-reveal.js" defer></script>
+  <script src="./js/sections/ecosystem.js" defer></script>
+  <script src="./js/sections/cockpit.js" defer></script>
+  <script src="./js/sections/enclave.js" defer></script>
+  <script src="./js/sections/services-cases.js" defer></script>
+  <script src="./js/sections/knowledge-index.js" defer></script>
+  <script src="./js/sections/conversion.js" defer></script>
+  <script src="./js/pages/home.js" defer></script>
+</body>
+</html>

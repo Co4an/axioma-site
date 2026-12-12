@@ -1,0 +1,584 @@
+/* ==========================================================================
+   LIQUID GLASS 8-PRODUCT BENTO (VARIANT B · OBSIDIAN AMBIENT)
+   Smoked dark Liquid Glass panels + bespoke live mini-interfaces (no cursor glare)
+   ========================================================================== */
+
+.lg-catalog-stage {
+  position: relative;
+  border-radius: 24px;
+  padding: 26px 16px 32px;
+  overflow: hidden;
+  color: var(--surface-base);
+  background-color: #090C10;
+  background-image:
+    radial-gradient(ellipse 72% 52% at 18% 12%, rgba(148, 174, 214, 0.14) 0%, transparent 65%),
+    radial-gradient(ellipse 64% 48% at 84% 82%, rgba(255, 255, 255, 0.06) 0%, transparent 62%),
+    radial-gradient(ellipse 46% 38% at 52% 46%, rgba(92, 124, 176, 0.08) 0%, transparent 70%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 64px rgba(11, 14, 17, 0.14);
+}
+
+@media (min-width: 720px) {
+  .lg-catalog-stage {
+    padding: 34px 28px 40px;
+  }
+}
+
+@media (min-width: 1080px) {
+  .lg-catalog-stage {
+    padding: 40px 36px 46px;
+  }
+}
+
+.lg-catalog-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.lg-catalog-title {
+  font-size: clamp(1.4rem, 2.3vw, 1.85rem);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  color: var(--surface-base);
+  line-height: 1.15;
+}
+
+.lg-catalog-sub {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.74);
+  max-width: 56ch;
+}
+
+.lg-head-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--surface-base);
+  background: rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30);
+  transition: background-color 180ms var(--ease-fluid), transform 180ms var(--ease-fluid);
+}
+
+.lg-head-pdf:hover {
+  background: rgba(255, 255, 255, 0.19);
+  transform: translateY(-1px);
+}
+
+/* Bento Grid: 1 col -> 2x4 tablet -> 3 col desktop (2+1, 3, 3 = gap-free) */
+.lg-catalog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 720px) {
+  .lg-catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .lg-catalog-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Smoked Dark Liquid Glass Product Card (zero cursor glare) */
+.lg-card {
+  position: relative;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  overflow: hidden;
+  isolation: isolate;
+  cursor: pointer;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.05) 54%,
+    rgba(14, 18, 24, 0.36) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--surface-base);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.07),
+    0 18px 42px rgba(0, 0, 0, 0.32);
+  transition:
+    transform 220ms var(--ease-fluid),
+    border-color 220ms var(--ease-fluid),
+    box-shadow 220ms var(--ease-fluid);
+}
+
+/* Top specular optical meniscus */
+.lg-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.68) 25%,
+    rgba(205, 232, 255, 0.58) 50%,
+    rgba(255, 232, 212, 0.48) 75%,
+    transparent 100%
+  );
+  opacity: 0.72;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.lg-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.34);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    0 24px 52px rgba(0, 0, 0, 0.42);
+}
+
+.lg-card:focus-visible {
+  outline: 2px solid var(--surface-base);
+  outline-offset: 3px;
+}
+
+@media (min-width: 1080px) {
+  .lg-card.is-flagship {
+    grid-column: span 2;
+    padding: 24px;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.06) 52%,
+      rgba(12, 16, 22, 0.42) 100%
+    );
+  }
+}
+
+/* Card Header */
+.lg-prod-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.lg-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--surface-base);
+}
+
+.lg-status-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #34D399;
+}
+
+.lg-status-pill.is-beta::before {
+  background: #FBBF24;
+}
+
+.lg-prod-tag {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.66);
+  white-space: nowrap;
+}
+
+/* Mini-Interface Viewport */
+.lg-prod-visual {
+  border-radius: 14px;
+  min-height: 150px;
+  padding: 13px;
+  background: rgba(0, 0, 0, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+@media (min-width: 1080px) {
+  .lg-card.is-flagship .lg-prod-visual {
+    min-height: 162px;
+    padding: 16px;
+  }
+}
+
+.lg-prod-title {
+  font-size: 1.08rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--surface-base);
+  margin-bottom: 6px;
+}
+
+.lg-card.is-flagship .lg-prod-title {
+  font-size: 1.38rem;
+}
+
+.lg-prod-desc {
+  font-size: 0.84rem;
+  line-height: 1.52;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.lg-card.is-flagship .lg-prod-desc {
+  font-size: 0.88rem;
+  max-width: 62ch;
+}
+
+.lg-prod-foot {
+  padding-top: 12px;
+  border-top: 1px solid var(--hairline-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+}
+
+.lg-prod-metric {
+  color: rgba(255, 255, 255, 0.68);
+  white-space: nowrap;
+}
+
+.lg-prod-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lg-ext-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: var(--surface-base);
+  font-size: 0.72rem;
+  font-weight: 500;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.lg-ext-pill:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.lg-launch-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-base);
+  color: var(--neutral-black);
+  font-size: 0.74rem;
+  font-weight: 500;
+  transition: transform 160ms var(--ease-out), opacity 160ms var(--ease-out);
+}
+
+.lg-launch-pill:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.lg-card .service-more {
+  color: var(--surface-base);
+}
+
+/* ==========================================================================
+   BESPOKE DARK MINI-INTERFACES FOR ALL 8 PRODUCTS
+   ========================================================================== */
+.mini-radar-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  height: 100%;
+}
+
+@media (min-width: 600px) {
+  .mini-radar-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+
+.mini-pane {
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mini-slider-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.mini-slider-track {
+  flex: 1;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.16);
+  position: relative;
+}
+
+.mini-slider-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  position: relative;
+}
+
+.mini-slider-fill::after {
+  content: "";
+  position: absolute;
+  right: -4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.mini-board-svg {
+  width: 100%;
+  height: 124px;
+  display: block;
+}
+
+.mini-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mini-bar-row {
+  display: grid;
+  grid-template-columns: 62px 1fr 34px;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.mini-bar-track {
+  height: 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.mini-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--surface-base);
+}
+
+.mini-foot {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.tag-chip {
+  font-size: 0.66rem;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tag-chip.is-ok {
+  background: rgba(52, 211, 153, 0.18);
+  color: #6EE7B7;
+}
+
+.tag-chip.is-risk {
+  background: rgba(248, 113, 113, 0.20);
+  color: #FCA5A5;
+}
+
+.tag-chip.is-warn {
+  background: rgba(251, 191, 36, 0.20);
+  color: #FDE68A;
+}
+
+.mini-clauses {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mini-clause {
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.71rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--surface-base);
+}
+
+.mini-wave-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mini-wave-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.mini-wave {
+  flex: 1;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.mini-wave i {
+  display: block;
+  flex: 1;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.mini-wave.is-muted i {
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.mini-enclave {
+  border-radius: 10px;
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.mini-enclave-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.mini-chips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.mini-chip {
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--surface-base);
+  padding: 7px 5px;
+  text-align: center;
+  font-size: 0.68rem;
+}
+
+.mini-tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.mini-tier {
+  border-radius: 8px;
+  padding: 8px 6px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--surface-base);
+  text-align: center;
+}
+
+.mini-tier.is-accent {
+  background: var(--surface-base);
+  border-color: var(--surface-base);
+  color: var(--neutral-black);
+}
+
+.mini-tier strong {
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 500;
+}
+
+.mini-tier span {
+  display: block;
+  font-size: 0.65rem;
+  opacity: 0.72;
+}
+
+/* Reduced Transparency Fallback */
+@media (prefers-reduced-transparency: reduce) {
+  .lg-card,
+  .lg-head-pdf {
+    background: #11151B;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-color: rgba(255, 255, 255, 0.28);
+  }
+}
